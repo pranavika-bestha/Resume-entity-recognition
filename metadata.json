@@ -1,0 +1,5 @@
+{
+  "name": "resume entity recognition",
+  "description": "A sophisticated resume parsing system leveraging Gemini-3 for high-precision Named Entity Recognition. Extract personal names, organizations, locations, and dates with ease.",
+  "requestFramePermissions": []
+}
